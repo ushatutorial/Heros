@@ -1,0 +1,48 @@
+.container{
+  width: 1000px;
+  height: 650px;
+ /*border: 2px solid black;*/
+ display: flex;
+ justify-content: space-around;
+ flex-wrap: wrap;
+ gap: 20px;
+ padding: 50px; 
+  
+}
+.box{
+  width: 200px;
+  height: 300px;
+ /* border:2px solid red;*/
+  transition-property: background-color;
+  transition-duration: 3s;
+  display: flex;  /*this is for para move center*/
+  justify-content: center;
+  align-items: center;
+  position: relative;
+
+  
+}
+.box:hover{
+  background-color: peru;
+  padding: 20px;  /*became big like hotstar */
+}
+p{
+  font-size:40px ;
+  opacity: 0;  /*hide text */
+  transition: all 3s ease; /*text come fast  when click so use some time 3sec*/
+  position: absolute;
+  
+}
+.box:hover>p{   /*target the */
+  opacity: 1;     /*show text*/
+
+}
+img{
+  width: 100%;
+  height: 100%;
+  
+  position: absolute;
+}
+img:hover{  /*click image the image hide*/
+  opacity: 0;
+}
